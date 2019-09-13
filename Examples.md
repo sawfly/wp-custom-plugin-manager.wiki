@@ -1,10 +1,10 @@
 # Examples of usage
 
 ## Install
-Route: `/wp-json/plugin-installer/v1/install`<br>
+Route: `/wp-json/plugin-manager/v1/install`<br>
 Code Sample:
 ```
-$url = 'http://your-site.loc/wp-json/plugin-installer/v1/install';
+$url = 'http://your-site.loc/wp-json/plugin-manager/v1/install';
 $fileName = __DIR__ . '/your-custom-plugin-archive.zip';
 $post = [
     'fileToUpload' => curl_file_create($fileName)
@@ -22,10 +22,10 @@ $response = curl_exec($ch);
 ```
 
 ## Activate
-Route: `/wp-json/plugin-installer/v1/activate`<br>
+Route: `/wp-json/plugin-manager/v1/activate`<br>
 Code Sample:
 ```
-$url = 'http:/your-site.loc/wp-json/plugin-installer/v1/activate';
+$url = 'http:/your-site.loc/wp-json/plugin-manager/v1/activate';
 $post = [
     'pluginName' => 'plugin-root-directory/plugin-entrypoint-script.php'
 ];
@@ -46,10 +46,10 @@ $response = curl_exec($ch);
 ```
 
 ## Install and Activate
-Route: `/wp-json/plugin-installer/v1/install-activate`<br>
+Route: `/wp-json/plugin-manager/v1/install-activate`<br>
 Code Sample:
 ```
-$url = 'http:/your-site.loc/wp-json/plugin-installer/v1/install-activate';
+$url = 'http:/your-site.loc/wp-json/plugin-manager/v1/install-activate';
 $post = [
     'fileToUpload' => curl_file_create($fileName),
     'pluginName' => 'plugin-root-directory/plugin-entrypoint-script.php',
@@ -73,7 +73,7 @@ $response = curl_exec($ch);
 Route: `/wp-json/plugin-installer/v1/deactivate`<br>
 Code Sample:
 ```
-$url = 'http:/your-site.loc/wp-json/plugin-installer/v1/deactivate';
+$url = 'http:/your-site.loc/wp-json/plugin-manager/v1/deactivate';
 $post = [
     'pluginName' => 'plugin-root-directory/plugin-entrypoint-script.php',
 ];
@@ -94,10 +94,10 @@ $response = curl_exec($ch);
 ```
 
 ## Uninstall
-Route: `/wp-json/plugin-installer/v1/uninstall`<br>
+Route: `/wp-json/plugin-manager/v1/uninstall`<br>
 Code Sample:
 ```
-$url = 'http:/your-site.loc/wp-json/plugin-installer/v1/uninstall';
+$url = 'http:/your-site.loc/wp-json/plugin-manager/v1/uninstall';
 $post = [
     'pluginName' => 'plugin-root-directory/plugin-entrypoint-script.php',
 ];
