@@ -1,4 +1,4 @@
-# wp-custom-plugin-installer
+# wp-custom-plugin-manager
 Allows to install/activate/deactivate/remove custom plugins from zip archive
 
 ## Requirements
