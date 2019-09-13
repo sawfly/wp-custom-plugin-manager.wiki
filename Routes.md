@@ -3,4 +3,4 @@ This plugin provides a couple of routes that you can use for custom plugins mana
 2. `/wp-json/plugin-installer/v1/activate` - activate installed plugin;
 3. `/wp-json/plugin-installer/v1/install-activate` - 1 and 2 in one;
 4. `/wp-json/plugin-installer/v1/deactivate` - deactivate active plugun;
-5. `/wp-json/plugin-installer/v1/uninstall` - deactivate pugin and remove him from the filesystem; 
+5. `/wp-json/plugin-installer/v1/uninstall` - deactivate pugin and remove plugin from the filesystem; 
